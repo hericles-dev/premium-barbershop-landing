@@ -79,7 +79,8 @@ Se preferir, sirva o projeto com qualquer servidor HTTP local de sua escolha, co
 │   ├── gallery-corte.svg
 │   ├── gallery-detalhes.svg
 │   ├── hero-premium.svg
-│   └── mapa.svg
+│   ├── mapa.svg
+│   └── preview.png
 ├── index.html
 ├── script.js
 ├── styles.css
